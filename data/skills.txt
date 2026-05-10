@@ -1,0 +1,12 @@
+python
+machine learning
+pandas
+numpy
+sql
+data analysis
+scikit-learn
+api development
+excel
+tensorflow
+flask
+git
